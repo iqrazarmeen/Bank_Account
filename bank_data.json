@@ -1,0 +1,12 @@
+{
+    "Iqra Zarmeen": {
+        "pin": "1234",
+        "balance": 0,
+        "transactions": []
+    },
+    "iqra": {
+        "pin": "4321",
+        "balance": 0,
+        "transactions": []
+    }
+}
